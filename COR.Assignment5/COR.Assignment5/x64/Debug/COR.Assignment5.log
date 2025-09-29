@@ -1,0 +1,3 @@
+﻿  Main.cpp
+C:\Users\Colin\source\repos\COR.Assignment5\COR.Assignment5\Main.cpp(24,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  COR.Assignment5.vcxproj -> C:\Users\Colin\source\repos\COR.Assignment5\x64\Debug\COR.Assignment5.exe
